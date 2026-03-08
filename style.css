@@ -1,0 +1,68 @@
+body{
+    background-image:url("https://images.pexels.com/photos/3937174/pexels-photo-3937174.jpeg");
+    font-family:Poppins;
+    background-size: cover;
+    /* background-position: */
+    background-repeat:no-repeat ;
+    /* filter:blur(8px); */
+}
+
+.Navbar{
+    margin:0 auto;
+    margin-top: 40px;
+    background-color: rgb(46, 46, 146);
+    opacity: 0.19;
+    padding:30px;
+    width:600px;
+    border:0cqi;
+    border-radius: 50px;
+    box-shadow:rgb(7, 6, 6);
+    
+
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap: 30px;
+
+}
+
+nav a{
+    font-family:Poppins;
+    font-size:25px;
+    color: white;
+    transition: 0.3s;
+    text-decoration:dotted;
+    text-shadow:blue
+
+}
+
+nav a:hover{
+    font-size: 28px;
+    text-decoration:wavy;
+
+}
+
+.Navbar:hover{
+    background-color:
+}
+
+img{
+    
+    cursor: pointer;
+    border-radius: 50%;
+    object-fit: cover;
+    width: 120px; /* Adjusted for better consistency */
+    height: 120px;
+    margin-top: -110px;
+    margin-left: auto;
+}
+
+h1{
+    color:white;
+    margin-top: 50px;
+    text-align: center;
+    font-size:100px
+}
+
